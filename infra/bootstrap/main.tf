@@ -14,7 +14,7 @@ provider "aws" {
 
 variable "github_repo" {
   type = string
-  default = ""
+  default = "Brahmam-12/pulse-api-devops"
 }
 
 module "ecr" {

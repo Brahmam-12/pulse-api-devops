@@ -150,6 +150,7 @@ jobs:
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
           aws-region: ${{ secrets.AWS_REGION }}
+          role-skip-session-tagging: true
       
       - name: Login to ECR
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
